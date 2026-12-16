@@ -1,273 +1,324 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <title>Fatima Ezzeddine</title>
-  <style>
-    .blurred-div {
-      position: relative;
-      width: 200%;
-      max-width: 100%;
-      height: 100%;
-      background-color: rgba(255, 255, 255, 0.5);
-      backdrop-filter: blur(5px);
-      border-radius: 10px;
-      margin: 30px auto;
-      padding: 5%;
-      text-align: left;
-      font-size: 17px;
-      font-family:'Garamond';
-      line-height: 150%;
-    }
-
-    .image-container {
-      display: flex;
-      justify-content: space-between;
-    }
-
-    .image-container img {
-      max-width: 25%;
-    }
-
-  .div1 {
-      flex: 1 0 100%;
-      /* Set the desired width for div1 in mobile view */
-    }
-
-    .div2 {
-      flex: 1 0 100%;
-      /* Set the desired width for div2 in mobile view */
-    }
-
-    .cont {
-      display: flex;
-      flex-wrap: wrap;
-    }
-
-    @media (min-width: 768px) {
-      .div1 {
-        flex: 1 0 50%;
-        /* Set the desired width for div1 in larger screens */
-      }
-      
-      .div2 {
-        flex: 1 0 50%;
-        position: relative;
-        /* Set the desired width for div2 in larger screens */
-      }
-    }
-
-  </style>
-  <meta name="description" content="Fatima Ezzeddine's Website">
-  <meta name="author" content="Fatima Ezzeddine" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
-  <link rel="stylesheet" href="css/style.css">
-  <link rel="stylesheet" href="css/style-4.css">
-  <link rel="stylesheet" href="css/contact-me.css">
-  <link href='https://fonts.googleapis.com/css?family=Oswald:300' rel='stylesheet' type='text/css'>
-  <style type="text/css"> @import url('https://fonts.googleapis.com/css2?family=Ubuntu:wght@300&display=swap');</style>
-  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
-  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.2.0/css/all.css" integrity="sha384-hWVjflwFxL6sNzntih27bfxkr27PmbbK/iSvJ+a4+0owXq79v+lsFkW54bOGbiDQ" crossorigin="anonymous" type="text/css">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" type="text/css">
-
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fatima Ezzeddine</title>
+<meta name="description" content="Fatima Ezzeddine, postdoctoral researcher in Responsible AI at SUPSI, Lugano. Research on privacy, explainability and fairness in machine learning. Open to collaborations and to supervising bachelor’s and master’s students.">
+<meta property="og:title" content="Fatima Ezzeddine, Responsible AI researcher">
+<meta property="og:description" content="Privacy, explainability and fairness in machine learning. Open to collaborations and student supervision.">
+<meta property="og:type" content="website">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-<!-- particles.js container  -->
-<div id="particles-js"> </div>
+<a class="skip" href="#research">Skip to research</a>
+<header class="top"><a href="#top"><b>Fatima Ezzeddine</b></a>
+<nav aria-label="Sections"><a href="#research">Publications</a><a href="#topics">Thesis topics</a><a href="#join">Work with me</a><a href="#path">Experience</a><a href="#community">Community</a><a href="#lab">Demo</a><a href="#beyond">Photography</a><a href="#contact">Contact</a></nav></header>
 
-<div class="Name div1">
-  <h1 style="font-family:Garamond">Fatima Ezzeddine</h1>
-  <h2 style="font-family:Garamond"> PhD Student in Informatics @USI/SUPSI</h2>
-  <h5 style="font-family:Garamond"> Università della Svizzera italiana (USI)</h5>
-  <h5 style="font-family:Garamond"> University of Applied Sciences and Arts of Southern Switzerland (SUPSI)</h5>
-  <br>
-  <a href="https://www.linkedin.com/in/fatima-ezzeddine-324266182/" style="color: white;"><i class="fab fa-linkedin" style="font-size: 2em;"></i></a>
-  &nbsp;
-  <a href="https://github.com/FatimaEzzedinee" style="color: white;"><i class="fab fa-github" style="font-size: 2em;"></i></a>
-  &nbsp;
-  <a href="https://medium.com/@fatima7199ezz" style="color: white;"><i class="fab fa-medium" style="font-size: 2em;"></i></a>
-  &nbsp;
-  <a href="https://www.facebook.com/profile.php?id=100010933728004" style="color: white;"><i class="fab fa-facebook" style="font-size: 2em;"></i></a>
-  &nbsp;
-  <a href="https://www.instagram.com/fatima_ezzeddine7/" style="color: white;"><i class="fab fa-instagram" style="font-size: 2em;"></i></a>
-  &nbsp;
-  <a href="https://scholar.google.com/citations?user=r0M0vyMAAAAJ&hl=en" style="color: white;"><i class="fab fa-google" style="font-size: 2em;"></i></a>
-  <br><br><br>
-  <div class="image-container">
-    <img src="privacy.jpg" alt="Image 1">
-    <img src="xai.jpg" alt="Image 2">
-    <img src="brain_ai.jpg" alt="Image 3">
-  </div>
-  
-</div>
-
-<br>
-
-<div class="text div2">
-  <nav class="style-4">
-    <ul class="menu-4">
-      <li class="current"><a href="#Home" data-hover="About Me">About Me</a></li>
-      <li class="current"><a href="#Education" data-hover="Education">Education</a></li>
-      <li class="current"><a href="#Experience" data-hover="Experience">Experience</a></li>
-      <li class="current"><a href="#Skills" data-hover="Skills">Skills</a></li>
-      <li class="current"><a href="#Awards" data-hover="Awards">Awards</a></li>
-      <li class="current"><a href="#Activities" data-hover="Activities">Activities</a></li>
-      <li class="current"><a href="#Publications" data-hover="Publications">Publications</a></li>
+<main id="top">
+<section class="band hero">
+  <div class="intro">
+    <h1>Fatima Ezzeddine</h1>
+    <p class="role">Postdoctoral Researcher in Responsible AI<br>University of Applied Sciences and Arts of Southern Switzerland (SUPSI), Lugano</p>
+    <p class="links"><a href="mailto:fatima.ezzeddine@supsi.ch">fatima.ezzeddine@supsi.ch</a><a href="https://scholar.google.com/citations?user=r0M0vyMAAAAJ" target="_blank" rel="noopener">Google Scholar</a><a href="https://www.linkedin.com/in/fatima-ezzeddine-324266182" target="_blank" rel="noopener">LinkedIn</a></p>
+    <p>I study how to make AI systems private, explainable and fair at the same time. These goals can conflict: an explanation that helps a person understand a decision can also help an attacker copy the model or learn about its training data. I measure these risks and design defences against them.</p>
+    <h2>My research so far</h2>
+    <ul class="log">
+      <li><span class="when">2026 &ndash; now</span><div><h3>Private language models, SUPSI</h3><p>In the <a href="https://www.aramis.admin.ch/Beteiligte/?ProjectID=57987&amp;Sprache=fr-CH" target="_blank" rel="noopener">TrustML project</a>, I develop privacy-preserving inference methods for large language models. I also study how people share personal data with AI systems.</p></div></li>
+      <li><span class="when">2022 &ndash; 2026</span><div><h3>Privacy, explainability and fairness, PhD at USI</h3><p>I showed how explanations can be exploited for membership inference and model extraction, and studied defences based on differential privacy and active learning. I also developed counterfactual explanations that are fair to individuals and groups. <a href="https://sonar.ch/documents/336472/files/2026INF007.pdf?download" target="_blank" rel="noopener">Read the thesis</a>.</p></div></li>
+      <li><span class="when">2026</span><div><h3>Counterfactual fairness, visit to UQAM, Montréal</h3><p>With Prof. Sébastien Gambs, I worked on fairness through causal reasoning: would a decision change if a person’s protected attribute were different?</p></div></li>
+      <li><span class="when">2025</span><div><h3>Collective privacy, visit to ETH Zürich</h3><p>In Prof. Verena Zimmermann’s group, I studied privacy as something that concerns groups as well as individuals, and how regulation could protect it.</p></div></li>
+      <li><span class="when">2022</span><div><h3>Explainable AI for networks, SUPSI</h3><p>I applied explainable AI to models that identify failures in microwave networks.</p></div></li>
+      <li><span class="when">2021</span><div><h3>Online manipulation, Lebanese University</h3><p>With researchers from SUPSI, I developed machine learning methods that detect malicious accounts on Twitter, including trolls, from their behaviour.</p></div></li>
     </ul>
-  </nav>
-  <div class='blurred-div' id='content'>
-    <div id="Home">
-      <h1>About me</h1>
-      <hr>
-      <br>
-      <p><i class="fas fa-calendar-alt icon"></i> 7 January 1999</p>
-      <p><i class="fas fa-map-marker-alt icon"></i> Lugano, Switzerland</p>
-      <p><i class="fas fa-globe icon"></i> Lebanese</p>
-      <p><i class="fas fa-envelope icon"></i> fatima.ezzeddine@usi.ch</p>
-      <p><i class="fas fa-envelope icon"></i> fatima.ezzeddine@supsi.ch</p>
-      <p><i class="fas fa-envelope icon"></i> fatima_ezzeddine@outlook.com</p>
-      <p><i class="fas fa-phone-alt icon"></i> +41 78 255 52 44</p>
-      <br>
-      Drop Me an email or a message and let's chat!
-    </div>
-    <br><br>
-    <hr>
-    <div id="Education">
-      <h1>Education</h1>
-      <hr>
-      <br>
-      <h2><b>PhD Degree</b></h2>
-      <p><strong>2022 - present:</strong> Informatics, Università della Svizzera Italiana (USI), Faculty of Informatics.</p>
-      <p><strong>Specialization:</strong> Artificial Intelligence (AI), Explainable Artificial Intelligence (XAI), Machine Learning (ML), Privacy.</p>
-      <p><strong>Advisors:</strong> Prof. Marc Langheinrich (Università della Svizzera italiana) and Prof. Silvia Giordano (University of Applied Sciences and Arts of Southern Switzerland - SUPSI).</p>
-      <p><strong>Activities:</strong> Research about privacy-preserving Machine Learning and the tradeoff privacy and explainability.</p>
-      <br>
-      <h2>MSc Degree</h2>
-      <p><strong>2019 - 2021:</strong> Information Systems and Data Intelligence, Lebanese University - Faculty of Science I, Applied Mathematics Department.</p>
-      <p><strong>Thesis Title:</strong> Behavior Analysis and Detection of Trolls Via Inverse Reinforcement Learning and Recurrent Neural Networks.</p>
-      <p><strong>Advisors:</strong> Prof. Ihab Sbeity (Lebanese University) and Prof. Silvia Giordano (SUPSI).</p>
-      <p><strong>Rank:</strong> Graduated among top 3 of class. Grade: 79.22/100.</p>
-      <br>
-      <h2>BSc Degree</h2>
-      <p><strong>2016 - 2019:</strong> Computer Science, Lebanese University - Faculty of Science I, Applied Mathematics Department.</p>
-      <p><strong>Graduation Project:</strong> Gates Management System - Internet of Things (IoT) project powered by Raspberry Pi to manage visitor and tenant access to gates via facial recognition.</p>
-      <br>
-      <h2>Secondary School/Baccalaureate Degree</h2>
-      <p><strong>2016:</strong> Abbassieh Public High School, Lebanese baccalaureate in General Sciences.</p>
-    </div>
-    <br><br>
-    <hr>
-    <div id="Experience">
-      <h1>Research Experience</h1>
-      <hr>
-      <br>
-      <p><strong>March 2023 - present:</strong> Master students Assistant, University of Applied Sciences and Arts of Southern Switzerland, Department of Innovative Technologies.</p>
-      <br>
-      <p><strong>February 2022 - July 2022:</strong> Research Collaborator, Application of Explainable Artificial Intelligence technologies, University of Applied Sciences and Arts of Southern Switzerland, Department of Innovative Technologies.</p>
-      <br>
-      <p><strong>March - November 2021:</strong> Lebanese University - SUPSI - A project in collaboration between the Lebanese University and the University of Applied Sciences and Arts of Southern Switzerland (SUPSI).</p>
-      <p>Develop ML-based techniques to identify malicious accounts. Methods used: Inverse Reinforcement Learning, Recurrent Neural Networks, exploratory sequential data analysis.</p>
-    </div>
-    <br><br>
-    <hr>
-    <div id="Industrial Experience">
-      <h1>Industrial Experience</h1>
-      <hr>
-      <br>
-      <p><strong>February 2022 - August 2022</strong> Software Engineer at Intalio-Everteam Global services - Member of the Research and Development AI Team and the Expertise Team. Roles: Develop AI-based systems using machine learning and Artificial Intelligence. Develop web-based services using .NET Core 6.</p>
-      <br>
-      <p><strong>November 2021 - February 2022</strong> Software Engineer at Mayan Cycles Sustainability Solutions - Member of the Software Team. Roles: environmental data analysis and visualization, project planning, building databases, web development.</p>
-      <br>
-      <p><strong>September - November 2020</strong> Machine Learning Content Developer at Zaka - Internship. Understand the technical aspect of artificial intelligence and the fundamental concepts: Deep learning, Computer vision, Time-series data Prediction/Classification, basics of Reinforcement learning.</p>
-      <br>
-      <p><strong>August - September 2019</strong> Software Engineer at Intalio-Everteam Global services - Internship. Building Databases using MySQL, developing a full website using Visual Studio 2017, Asp.Net Core, CSharp.NET, Entity Framework 5.0. Developing a GUI using Python (Kivy framework) and mastering Raspberry PI software.</p>
-    </div>
-    <br><br>
-    <hr>
-    <div id="Skills">
-      <h1>Skills</h1>
-      <hr>
-      <br>
-      <p><strong>Programming:</strong> Python, Java, C, Csharp, Prolog, SPARQL, OWL, MATLAB.</p>
-      <br>
-      <p><strong>Frameworks:</strong> Python for Machine Learning and Data Science (Keras, TensorFlow, Pytorch, Numpy, Pandas, scikit-learn), for Reinforcement Learning (OpenAI Gym), Docker, Kubernetes.</p>
-      <br>
-      <p><strong>Development:</strong> JavaFx, PHP, Asp.Net Core, HTML, Ajax, JQuery, JavaScript, Flask.</p>
-      <br>
-      <p><strong>Data Base:</strong> SQL, NoSQL (Mongo DB).</p>
-      <br>
-      <p><strong>OS:</strong> Windows, Linux.</p>
-      <br>
-      <p><strong>Softwares:</strong> ArcGIS, Git/Github, Jira, Hadoop, Oracle, Unity, Rapid Miner.</p>
-      <br>
-      <p><strong>Other:</strong> Latex, System Administration, Multi-threading, Multi-Processing, Design Patterns, Socket Programing.</p>
-    </div>
-    <br><br>
-    <hr>
-    <div id="Awards">
-      <h1>Honors and Awards</h1>
-      <hr>
-      <br>
-      <p>Swiss Government Excellence Scholarship for a PhD program in Informatics at USI (Università della Svizzera italiana).</p>
-    </div>
-    <br><br>
-    <hr>
-    <div id="Activities">
-      <h1>Activities</h1>
-      <hr>
-      <br>
-      <p><strong>Nov. 2021 - July 2022:</strong> Lebanese Red Cross Volunteer: Youth and Junior sector. Part of the Humanitarian Values and Principles Program (HVP).</p>
-      <br>
-      <p><strong>2021:</strong> Beirut AI Member</a>: Community of Lebanese Artificial Intelligence enthusiasts from different backgrounds.</p>
-    </div>
-    <br><br>
-    <hr>
-    <div id="Teaching">
-      <h1>Teaching Assistant</h1>
-      <hr>
-      <br>
-      <p><strong>Feb. 2023 - present:</strong> Machine Learning Course for Bachelors and Master in Financial Technology and Computing</p>
-    </div>
-    <br><br>
-    <hr>
-    <div id="Publications">
-      <h1>Publications</h1>
-      <hr>
-      <br>
-      <p><strong>2023</strong> - SAC-FACT: Soft Actor-Critic Reinforcement Learning for Counterfactual Explanations (accepted) - 1st International Conference on eXplainable Artificial Intelligence (xAI 2023).</p>
-      <p>Authors:<strong> Fatima Ezzeddine</strong>, Omran Ayoub, Davide Andreoletti and Silvia Giordano.</p>
-      <br>
-      <p><strong>2023</strong> - ML-based Network Pruning for Routing Data Overhead Reduction in Wireless Sensor Networks (published) - Wireless On-demand Network systems and Services Conference.</p>
-      <p>Authors: Davide Andreoletti, Cristina Rottondi, <strong>Fatima Ezzeddine</strong>, Omran Ayoub and Silvia Giordano.</p>
-      <br>
-      <p><strong>2022</strong> - On the Benefits of Explainable Artificial Intelligence in Communication Networks: A Use Case of Failure Identification in Microwave Networks (published) - 'Computer Networks Journal'.</p>
-      <p>Authors: Omran Ayoub, Nicola Di Cicco, <strong>Fatima Ezzeddine</strong>, Federica Bruschetta, Michele Milano, Francesco Musumeci, Claudio Passera and Massimo Tornatore.</p>
-      <br>
-      <p><strong>2022</strong> - On Using Explainable Artificial Intelligence for Failure Identification in Microwave Networks (published) - Conference on Innovation in Clouds, Internet and Networks (ICIN 2022).</p>
-      <p>Authors: Omran Ayoub, Francesco Musumeci, <strong>Fatima Ezzeddine</strong>, Claudio Passera, and Massimo Tornatore.</p>
-      <br>
-      <p><strong>2022</strong> - Tantrum-Track: Context and Ontological Representation Model for Recommendation and Tracking Services for People with Autism (published)- 'Artificial Intelligence Conference 2022 (IntelliSys 2022), and Springer Nature Series'</p>
-      <p>Authors: Hamid Mcheik, <strong>Fatima Ezzeddine</strong>, Fatima Lakkis, Batoul Mcheik, Mariam Ezzeddine.</p>
-      <br>
-      <p><strong>2022</strong> - Characterizing and Detecting State-Sponsored Troll Activity on Social Media - Paper submitted.</p>
-      <p>Authors: <strong>Fatima Ezzeddine</strong>, Omran Ayoub, Silvia Giordano, Gianluca Nogara, Ihab Sbeity, Emilio Ferrara, and Luca Luceri.</p>
-    </div>
-<br>
-    Figures from:
-    <br>
-    1. https://students.bowdoin.edu/bowdoin-science-journal/csci-tech/mimicking-the-human-brain-the-role-of-heterogeneity-in-artificial-intelligence/
-    <br>
-    2. unsplash.com
+    <p>I am open to research collaborations, and to supervising bachelor’s and master’s students.</p>
+    <div class="acts"><a class="btn full" href="#join">Work with me</a><a class="btn" href="#research">Publications</a><a class="btn" href="https://sonar.ch/documents/336472/files/2026INF007.pdf?download" target="_blank" rel="noopener">PhD thesis</a></div>
   </div>
-</div>
+  <img src="assets/fatima-ezzeddine.jpg" width="615" height="615" alt="Portrait of Fatima Ezzeddine">
+</section>
 
+<!-- Call for papers: delete this section once the submission deadline (1 February 2027) has passed. -->
+<section class="call" id="call">
+  <div>
+    <p class="kind">Call for papers: special session at xAI 2027</p>
+    <h2><a href="https://xaiworldconference.com/2027/privacy-and-fairness-risks-of-ai-explanations/" target="_blank" rel="noopener">Privacy and Fairness Risks of AI Explanations</a></h2>
+    <p>When do explanations support privacy and fairness, and when do they cause harm? Topics include privacy attacks that exploit explanations, fairwashing, unequal access to recourse, and the trade-offs between privacy, fairness and utility.</p>
+  </div>
+  <dl>
+    <div><dt>Submissions open</dt><dd>15 January 2027</dd></div>
+    <div><dt>Article deadline</dt><dd>1 February 2027</dd></div>
+    <div><dt>Notification</dt><dd>7 March 2027</dd></div>
+  </dl>
+</section>
 
-<!-- scripts -->
-<script src="particles.js"></script>
-<script src="js/app.js"></script>
-<!-- stats.js  <script src="js/lib/stats.js"></script> -->
+<section class="band tinted">
+  <h2>Honours and awards</h2>
+  <div class="prize">
+    <div><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="9" r="6"/><path d="M8.5 14 7 22l5-3 5 3-1.5-8"/><path d="m9.7 9 1.6 1.6 3-3.2"/></svg><b>Best Doctoral Proposal Award</b><p>World Conference on eXplainable Artificial Intelligence (xAI 2024), Valletta, Malta, for “Privacy Implications of Explainable AI in Data-Driven Systems”.</p><p class="fact">The conference accepted <a href="https://ceur-ws.org/Vol-3793/preface.pdf" target="_blank" rel="noopener">18 doctoral proposals</a> that year.</p></div>
+    <div><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2.5h8l5 5v14H6z"/><path d="M14 2.5v5h5"/><path d="m12.5 10.5 1.1 2.3 2.5.3-1.8 1.7.4 2.5-2.2-1.2-2.2 1.2.4-2.5-1.8-1.7 2.5-.3z"/></svg><b>Best Student Paper Award nomination</b><p>International Joint Conference on Neural Networks (IJCNN 2026), for “Explanations Leak: Membership Inference with Differential Privacy and Active Learning Defense”.</p><p class="fact">The conference accepted <a href="https://attend.ieee.org/wcci-2026/wp-content/uploads/sites/689/WCCI-2026-Full-Program.pdf" target="_blank" rel="noopener">about 40% of 4,178 submitted papers</a>.</p></div>
+    <div><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9.5 12 5l10 4.5L12 14z"/><path d="M6.5 11.8V17c1.6 1.5 3.4 2.2 5.5 2.2s3.900-.7 5.500-2.200v-5.200"/><path d="M22 9.500V16"/></svg><b>Swiss Government Excellence Scholarship (ESKAS)</b><p>2022 to 2026, for the PhD programme in Informatics at Università della Svizzera italiana.</p><p class="fact">The awarding commission describes the scholarships as “prestigious and highly competitive”, with an expected success rate of <a href="https://oia.ugm.ac.id/wp-content/uploads/sites/326/2024/08/06_ESKAS_Will_You_Be_My_Supervisor_v2024e.pdf" target="_blank" rel="noopener">around 15 to 20%</a> (2024 guide). They are open to researchers from <a href="https://www.sbfi.admin.ch/en/swiss-government-excellence-scholarships" target="_blank" rel="noopener">more than 180 countries</a>.</p></div>
+  </div>
+</section>
 
+<section class="band" id="research">
+  <h2>Publications, by where they meet</h2>
+  <p class="lead">Each dot is a peer-reviewed paper. Choose two themes to see the papers that combine them, or select a dot to find its paper.</p>
+  <div class="work">
+    <div class="map"><svg viewBox="0 0 520 520" role="group" aria-label="Map of papers by theme">
+      <circle class="ring" data-k="privacy" cx="180" cy="190" r="150"/><circle class="ring" data-k="explainability" cx="340" cy="190" r="150"/><circle class="ring" data-k="fairness" cx="260" cy="330" r="150"/>
+      <text x="165" y="28">Privacy</text><text x="355" y="28">Explainability</text><text x="260" y="506">Fairness</text>
+      <text class="small" x="108" y="172">Current work:</text><text class="small" x="108" y="193">private LLM</text><text class="small" x="108" y="214">inference</text>
+      <text class="small" x="53" y="472">Other work</text>
+      <g id="dots"></g>
+      <a class="thesis" href="https://sonar.ch/documents/336472/files/2026INF007.pdf?download" target="_blank" rel="noopener" aria-label="Read the PhD thesis"><rect x="212" y="218" width="96" height="38" rx="6"/><text x="260" y="243">PhD thesis</text></a>
+    </svg></div>
+    <div><div class="tools" id="themes" role="group" aria-label="Filter by theme"></div>
+    <input type="search" id="search" aria-label="Search publications" placeholder="Search title, co-author, venue or year">
+    <p id="count" role="status"></p><ol id="list"></ol>
+    <noscript>The publication list needs JavaScript.</noscript></div>
+  </div>
+</section>
 
+<section class="band tinted" id="topics">
+  <h2>Potential thesis topics</h2>
+  <p class="lead">These are starting points, mainly for master’s theses. The scope can be adapted to your level and background, and you are welcome to propose your own idea.</p>
+  <ul class="topics">
+    <li><h3>Who does an LLM believe? Race and gender in high-stakes recommendations</h3><p>Large language models increasingly support decisions such as hiring and loan approval. This thesis tests whether they give equivalent information different credibility depending on who provides it, a phenomenon related to testimonial injustice. You will compare recommendations for otherwise similar candidates across race and gender, including their combined effect, and then test whether counterfactual data augmentation reduces the gaps without blurring real differences in qualifications.</p><a href="mailto:fatima.ezzeddine@supsi.ch?subject=Thesis%20topic%3A%20Who%20does%20an%20LLM%20believe%3F%20Race%20and%20gender%20in%20high-stakes%20recommendations" aria-label="Ask about this topic: Who does an LLM believe? Race and gender in high-stakes recommendations">Ask about this topic</a></li>
+    <li><h3>Fairness, privacy and energy in fine-tuned LLMs</h3><p>Fine-tuning with differentially private stochastic gradient descent (DP-SGD) protects training data, but it can also change who the model treats well and how much energy it uses. You will train models under different privacy budgets and measure demographic disparities, training time, memory and energy consumption. The goal is to find configurations that offer the best trade-offs, and to turn them into practical guidance for responsible deployment.</p><a href="mailto:fatima.ezzeddine@supsi.ch?subject=Thesis%20topic%3A%20Fairness%2C%20privacy%20and%20energy%20in%20fine-tuned%20LLMs" aria-label="Ask about this topic: Fairness, privacy and energy in fine-tuned LLMs">Ask about this topic</a></li>
+    <li><h3>Machine unlearning and privacy: is the data really forgotten?</h3><p>Machine unlearning aims to remove the influence of specific training data without retraining a model from scratch, for example when a person asks for their data to be deleted. This thesis examines whether the data is truly forgotten. You will apply unlearning methods to a trained model, use membership inference attacks to look for remaining traces, and study whether comparing the model before and after unlearning exposes the very people who asked to be removed.</p><a href="mailto:fatima.ezzeddine@supsi.ch?subject=Thesis%20topic%3A%20Machine%20unlearning%20and%20privacy%3A%20is%20the%20data%20really%20forgotten%3F" aria-label="Ask about this topic: Machine unlearning and privacy: is the data really forgotten?">Ask about this topic</a></li>
+    <li><h3>Do LLM explanations leak private data?</h3><p>Language models often explain their answers with a written rationale. This thesis tests whether those rationales reveal personal information from the prompt or the training data, even when the answer itself does not. You will design prompts that contain synthetic personal details, measure how often they appear in the model’s reasoning, and compare ways to limit the leakage while keeping the explanations useful.</p><a href="mailto:fatima.ezzeddine@supsi.ch?subject=Thesis%20topic%3A%20Do%20LLM%20explanations%20leak%20private%20data%3F" aria-label="Ask about this topic: Do LLM explanations leak private data?">Ask about this topic</a></li>
+    <li><h3>Detecting fairwashing in AI explanations</h3><p>An explanation can make a discriminatory model look fair, a practice known as fairwashing. This thesis develops tests that reveal it. You will train models with known biases, produce explanations that hide them, and study which signals give the manipulation away. The goal is a practical check that auditors could run before they trust an explanation.</p><a href="mailto:fatima.ezzeddine@supsi.ch?subject=Thesis%20topic%3A%20Detecting%20fairwashing%20in%20AI%20explanations" aria-label="Ask about this topic: Detecting fairwashing in AI explanations">Ask about this topic</a></li>
+    <li><h3>Fair recourse under privacy</h3><p>Counterfactual explanations tell people what to change to get a better decision, and adding noise to them can protect the model and its training data. This thesis asks who pays for that protection. You will generate private counterfactual explanations at different privacy levels, measure how valid and how demanding the advice is for each demographic group, and explore ways to keep it fair.</p><a href="mailto:fatima.ezzeddine@supsi.ch?subject=Thesis%20topic%3A%20Fair%20recourse%20under%20privacy" aria-label="Ask about this topic: Fair recourse under privacy">Ask about this topic</a></li>
+    <li><h3>What can a chatbot infer about people who never used it?</h3><p>A conversation with a chatbot can reveal a lot about someone who is only mentioned in it. This thesis measures how much. You will create synthetic conversations, test which attributes of the people mentioned a language model can infer, such as health, job or location, and build a tool that rewrites messages before they are sent. The goal is to protect those people while keeping the chatbot’s answer useful. A smaller version also suits a bachelor’s thesis.</p><a href="mailto:fatima.ezzeddine@supsi.ch?subject=Thesis%20topic%3A%20What%20can%20a%20chatbot%20infer%20about%20people%20who%20never%20used%20it%3F" aria-label="Ask about this topic: What can a chatbot infer about people who never used it?">Ask about this topic</a></li>
+    <li><h3>What AI agents reveal about their users</h3><p>AI agents browse, call tools and take actions for a person, and their action logs are often shown to explain what they did. This thesis examines what those logs disclose. You will collect traces from agents working on realistic tasks with synthetic users, test which personal attributes can be inferred from them, and propose ways to redact or summarise logs without losing transparency.</p><a href="mailto:fatima.ezzeddine@supsi.ch?subject=Thesis%20topic%3A%20What%20AI%20agents%20reveal%20about%20their%20users" aria-label="Ask about this topic: What AI agents reveal about their users">Ask about this topic</a></li>
+    <li><h3>Private explanations in federated learning</h3><p>Federated learning lets several organisations train a model together without sharing their raw data. Explanations of the shared model may still expose one participant’s data. You will build a federated setup, test whether explanations make it easier to infer who took part or what their data looks like, and evaluate defences such as differential privacy against the loss in explanation quality.</p><a href="mailto:fatima.ezzeddine@supsi.ch?subject=Thesis%20topic%3A%20Private%20explanations%20in%20federated%20learning" aria-label="Ask about this topic: Private explanations in federated learning">Ask about this topic</a></li>
+  </ul>
+</section>
 
+<section class="band join" id="join">
+  <h2>Work with me</h2>
+  <div class="two">
+    <div><h3>Bachelor’s and master’s students</h3><p>I am open to supervising theses. I have co-supervised twelve so far, including three in progress, on topics from membership inference to fair counterfactual explanations. Tell me your programme, your timeline and what you would like to explore.</p>
+    <a class="btn" href="mailto:fatima.ezzeddine@supsi.ch?subject=Thesis%20supervision">Ask about a thesis</a></div>
+    <div><h3>Researchers and partners</h3><p>I am open to collaborations on privacy, explainability and fairness in machine learning, on privacy for LLMs, and on how people share personal data with AI systems.</p>
+    <a class="btn" href="mailto:fatima.ezzeddine@supsi.ch?subject=Research%20collaboration">Propose a collaboration</a></div>
+  </div>
+</section>
+
+<section class="band" id="path">
+  <h2>Experience and education</h2>
+  <div class="two gap">
+    <div class="col"><h3>Research</h3><ul class="log">
+      <li><span class="when">Sept 2026 – now</span><div><h3>Postdoctoral Researcher, SUPSI</h3><p>Department of Innovative Technologies, Lugano. Privacy-preserving inference for LLMs, Responsible AI and computational social science.</p></div></li>
+      <li><span class="when">2022 – 2026</span><div><h3>PhD Researcher, Università della Svizzera italiana</h3><p>Responsible AI, in collaboration with SUPSI.</p></div></li>
+      <li><span class="when">April 2026</span><div><h3>Academic Visitor, Université du Québec à Montréal</h3><p>Counterfactual fairness and causal reasoning, with Prof. Sébastien Gambs.</p></div></li>
+      <li><span class="when">Jan – May 2025</span><div><h3>Academic Visitor, ETH Zürich</h3><p>Collective privacy, in the Security, Privacy and Society group led by Prof. Verena Zimmermann.</p></div></li>
+      <li><span class="when">Feb – July 2022</span><div><h3>Research Collaborator, SUPSI</h3><p>Explainable AI for failure detection in microwave networks.</p></div></li>
+      <li><span class="when">Mar – Nov 2021</span><div><h3>Researcher, Lebanese University</h3><p>Machine learning to identify malicious accounts on Twitter, with researchers from SUPSI.</p></div></li>
+    </ul></div>
+    <div class="col"><h3>Education</h3><ul class="log">
+      <li><span class="when">2022 – 2026</span><div><h3>PhD, Faculty of Informatics, Università della Svizzera italiana</h3><p><a href="https://sonar.ch/documents/336472/files/2026INF007.pdf?download" target="_blank" rel="noopener">Analyzing the interplay between privacy, explainability, and fairness in responsible artificial intelligence</a>. Advisors: Prof. Marc Langheinrich, Prof. Silvia Giordano and Dr. Omran Ayoub.</p></div></li>
+      <li><span class="when">2019 – 2021</span><div><h3>MSc in Information Systems and Data Intelligence, Lebanese University</h3><p>Thesis on detecting trolls with inverse reinforcement learning and recurrent neural networks. Among the top 3 of the class.</p></div></li>
+      <li><span class="when">2016 – 2019</span><div><h3>BSc in Computer Science, Lebanese University</h3><p>Graduation project: gate access by facial recognition on a Raspberry Pi.</p></div></li>
+    </ul>
+    <h3 class="next">Teaching at USI</h3><ul class="log">
+      <li><span class="when">Fall 2023, 2024, 2025</span><div><h3>Artificial Intelligence, teaching assistant</h3><p>Bachelor’s in Informatics and in Data Science, with Prof. Luca Maria Gambardella. 55 students.</p></div></li>
+      <li><span class="when">Spring 2023, 2024</span><div><h3>Machine Learning, teaching assistant</h3><p>Bachelor’s in Informatics and Master’s in Financial Technology and Computing, with Prof. Cesare Alippi. 55 students.</p></div></li>
+    </ul></div>
+  </div>
+</section>
+
+<section class="band" id="community">
+  <h2>Community, supervision and skills</h2>
+  <div class="folds">
+  <details open><summary>Organising</summary><ul class="log">
+    <li><span class="when">2027</span><div class="items">
+      <p>Special session “<a href="https://xaiworldconference.com/2027/privacy-and-fairness-risks-of-ai-explanations/" target="_blank" rel="noopener">Privacy and Fairness Risks of AI Explanations</a>”, World Conference on eXplainable Artificial Intelligence (xAI 2027)</p>
+    </div></li>
+    <li><span class="when">2026</span><div class="items">
+      <p>Local Organizing Committee Chair, IFIP Networking, Lugano, Switzerland</p>
+    </div></li>
+    <li><span class="when">2025</span><div class="items">
+      <p>Chair and organiser of the special track “Explainability, Privacy, and Fairness in Trustworthy AI”, xAI 2025, Istanbul, Turkey</p>
+    </div></li>
+    <li><span class="when">2024</span><div class="items">
+      <p>Student assistant, International Conference on Artificial Neural Networks (ICANN 2024), Lugano, Switzerland</p>
+    </div></li>
+  </ul></details>
+  <details><summary>Programme committees</summary><ul class="log">
+    <li><span class="when">2026</span><div class="items">
+      <p>World Conference on eXplainable Artificial Intelligence (xAI 2026)</p>
+    </div></li>
+    <li><span class="when">2025</span><div class="items">
+      <p>IFIP Networking 2025, Technical Programme Committee</p>
+    </div></li>
+    <li><span class="when">2024</span><div class="items">
+      <p>Workshop on Trustworthy and Explainable Artificial Intelligence (TX4Nets), with IFIP Networking 2024, Technical Programme Committee</p>
+    </div></li>
+  </ul></details>
+  <details><summary>Reviewing</summary><ul class="log">
+    <li><span class="when">2026</span><div class="items">
+      <p>ACM Conference on Fairness, Accountability, and Transparency (ACM FAccT)</p>
+      <p>Neural Information Processing Systems (NeurIPS)</p>
+    </div></li>
+    <li><span class="when">2025</span><div class="items">
+      <p>International Conference on Artificial Neural Networks (ICANN 2025)</p>
+      <p>Regulatable ML Workshop at NeurIPS</p>
+      <p>Applied Soft Computing</p>
+      <p>IEEE Transactions on Big Data</p>
+      <p>Knowledge-Based Systems</p>
+      <p>Information and Software Technology</p>
+    </div></li>
+    <li><span class="when">2024</span><div class="items">
+      <p>International Conference on Artificial Neural Networks (ICANN 2024)</p>
+      <p>Workshop on XAI for U, at UbiComp/ISWC 2024</p>
+      <p>World Conference on eXplainable Artificial Intelligence (xAI 2024)</p>
+      <p>Scientific Reports</p>
+      <p>Regulatable ML Workshop at NeurIPS</p>
+    </div></li>
+    <li><span class="when">2023</span><div class="items">
+      <p>EPJ Data Science</p>
+    </div></li>
+  </ul></details>
+  <details><summary>Talks and presentations</summary><ul class="log">
+    <li><span class="when">2025</span><div class="items">
+      <p>Seminar at SUPSI: “Privacy Concerns in Machine Learning”, for the course Ethics, Law and Privacy in Data and Analytics</p>
+    </div></li>
+    <li><span class="when">2024</span><div class="items">
+      <p>Invited talk at BFH (Berner Fachhochschule), group of Prof. Mascha Kurpicz-Briki and Prof. Kerstin Denecke, Biel/Bienne, Switzerland</p>
+    </div></li>
+    <li><span class="when">2023</span><div class="items">
+      <p>Poster at the Synapse AI Symposium, Milan, Italy: “Towards Privacy-Preserving Counterfactual Explanations”</p>
+    </div></li>
+  </ul></details>
+  <details><summary>Summer schools and training</summary><ul class="log">
+    <li><span class="when">2025</span><div class="items">
+      <p>International Training School “Cybersecurity and Human Factors from an Industrial and Ethical Perspective” (COST Action BEiNG-WISE), Litochoro, Greece</p>
+    </div></li>
+    <li><span class="when">2024</span><div class="items">
+      <p>Summer School on Responsible Artificial Intelligence and Human Rights, Mila – Quebec Artificial Intelligence Institute, Montreal, Canada</p>
+      <p>Summer Research Institute on Systems, Security, and Privacy, EPFL School of Computer and Communication Sciences, Lausanne, Switzerland</p>
+    </div></li>
+  </ul></details>
+  <details><summary>Theses I have co-supervised</summary><ul class="log">
+    <li><span class="when">In progress</span><p>Fair Aware Model Extraction Attacks. Davide La Rosa, Università degli Studi di Parma, Dipartimento di Ingegneria e Architettura, Corso di Laurea in Ingegneria delle Tecnologie Informatiche (bachelor’s).</p></li>
+    <li><span class="when">In progress</span><p>Counterfactual Reasoning-based Membership Inference Attack. Marwa Zeineddine, USJ, Lebanon, master’s.</p></li>
+    <li><span class="when">In progress</span><p>Evaluating Online Search Content Reliability for High School Students. Nayana Manjali, SUPSI, bachelor’s.</p></li>
+    <li><span class="when">2025</span><p>Concept-Based Models for Enhancing Trust in Social Engineering Attack Detection. Yara Abdallah, Lebanese University.</p></li>
+    <li><span class="when">2025</span><p>From Traditional Models to Contrastive Predictive Coding: Context-Aware Malware Detection with GRU and Ensemble Classifiers. Hussein Omeiss, Lebanese University.</p></li>
+    <li><span class="when">2024</span><p>Towards Privacy-Preserving Counterfactual Explanations: A Comparative Study. Rinad Akel, Lebanese University.</p></li>
+    <li><span class="when">2024</span><p>Internal Membership Inference Attack on Private Federated Models. Sander Peeters, SUPSI, master’s.</p></li>
+    <li><span class="when">2024</span><p>Leveraging Active Learning to Balance Privacy and Explainability in Machine Learning Models. Osama Zammar, Lebanese University.</p></li>
+    <li><span class="when">2024</span><p>Generating Group-Fair Counterfactual Explanations Using Reinforcement Learning. Obaida Ammar, Lebanese University.</p></li>
+    <li><span class="when">2024</span><p>Analysing the Impact of Neural Network Complexity on Explainability and Privacy Leakage in Machine Learning. Abedelwahab Kassab, Lebanese University.</p></li>
+    <li><span class="when">2023</span><p>Differential Private Anomaly Detection: Performance and Explainability Analysis. Mirna Saad, Lebanese University.</p></li>
+    <li><span class="when">2023</span><p>Explainable Reinforcement Learning for Routing, Modulation Format and Spectrum Assignment. Rim Sayegh, Lebanese University.</p></li></ul></details>
+  <details><summary>Industry experience</summary><ul class="log">
+    <li><span class="when">Feb – Aug 2022</span><p>Software Engineer, Intalio, Lebanon. AI systems and web services, in the R&amp;D AI team and the Expertise team.</p></li>
+    <li><span class="when">Nov 2021 – Feb 2022</span><p>Software Engineer, Mayan Cycles Sustainability Solutions, remote. Environmental data analysis, databases and web development.</p></li>
+    <li><span class="when">Sept – Nov 2020</span><p>Machine Learning Content Developer, Zaka, Lebanon (internship). Teaching material on AI, deep learning, computer vision, time series and reinforcement learning.</p></li>
+    <li><span class="when">Aug – Sept 2019</span><p>Software Engineer, Intalio-Everteam Global Services, Lebanon (internship). Databases, a full website and a Python interface.</p></li></ul></details>
+  <details><summary>Technical skills</summary><ul class="log">
+    <li><span class="when">Machine learning</span><div class="items">
+      <p>TensorFlow, PyTorch, NumPy, Pandas, Hugging Face Transformers</p>
+    </div></li>
+    <li><span class="when">Privacy</span><div class="items">
+      <p>Opacus, PySyft, Flower</p>
+    </div></li>
+    <li><span class="when">Explainability</span><div class="items">
+      <p>Captum</p>
+    </div></li>
+    <li><span class="when">Reinforcement learning</span><div class="items">
+      <p>OpenAI Gym, Stable Baselines</p>
+    </div></li>
+    <li><span class="when">Programming</span><div class="items">
+      <p>Python, Java, C, C#, MATLAB</p>
+    </div></li>
+    <li><span class="when">Development</span><div class="items">
+      <p>JavaScript, jQuery, Ajax, HTML, PHP, ASP.NET Core, Flask, JavaFX, Docker, Kubernetes</p>
+    </div></li>
+    <li><span class="when">Databases</span><div class="items">
+      <p>SQL, MongoDB</p>
+    </div></li>
+  </ul></details>
+  <details><summary>Languages</summary><ul class="log">
+    <li><span class="when">Arabic</span><div class="items">
+      <p>Native</p>
+    </div></li>
+    <li><span class="when">English</span><div class="items">
+      <p>C1</p>
+    </div></li>
+    <li><span class="when">French</span><div class="items">
+      <p>B2, DELF certified</p>
+    </div></li>
+    <li><span class="when">Italian</span><div class="items">
+      <p>B1</p>
+    </div></li>
+  </ul></details>
+  <details><summary>Volunteering</summary><ul class="log">
+    <li><span class="when">Dec 2025 – now</span><div class="items">
+      <p>Swiss Red Cross, Centro Diurno Terapeutico, Manno, Switzerland</p>
+    </div></li>
+    <li><span class="when">Nov 2021 – July 2022</span><div class="items">
+      <p>Lebanese Red Cross, youth and junior sector, Humanitarian Values and Principles Program</p>
+    </div></li>
+  </ul></details>
+  </div>
+</section>
+
+<section class="band tinted" id="lab">
+  <h2>Can an explanation give the model away?</h2>
+  <p class="lead">This toy model approves or denies loans. Select a denied person and it explains what to change to be approved. An attacker collects those answers and redraws the border, in red. Two honest answers are already enough to copy most of it. Explain everyone, then add noise to protect the model, and see what that costs the people asking.</p>
+  <div class="demo">
+    <div class="lab"><svg id="field" role="img" aria-label="Map of a toy loan model. People on the light side are denied, people on the darker side are approved. A red line shows an attacker’s guess of the hidden border. The controls and results follow."></svg></div>
+    <div class="panel">
+      <div class="ctl"><button class="btn full" type="button" id="ask">Explain one more</button><button class="btn" type="button" id="all">Explain all</button><button class="btn" type="button" id="reset">Reset</button>
+      <label for="noise">Privacy noise <input type="range" id="noise" min="0" max="100" value="0"></label></div>
+      <div class="read" aria-live="polite">
+        <div><b class="bad" id="r-leak">–</b><span><strong>Privacy.</strong> How much of the model the attacker’s copy gets right</span></div>
+        <div><b id="r-valid">–</b><span><strong>Explainability.</strong> Advice that really leads to approval</span></div>
+        <div><b id="r-fair">–</b><span><strong>Fairness.</strong> Average change asked of circles vs squares</span></div>
+      </div>
+      <p id="asked"></p>
+    </div>
+  </div>
+</section>
+
+<section class="band beyond" id="beyond">
+  <h2>Beyond research</h2>
+  <p class="lead">Away from my desk, I enjoy photography. I mostly photograph nature, animals and quiet moments that I come across. I also volunteer with the Swiss Red Cross.</p>
+  <div class="photos" id="photos">
+    <div class="row">
+      <figure style="--r:1.3333"><a href="image/sunlit-forest.jpg"><img src="image/sunlit-forest.jpg" width="1600" height="1200" loading="lazy" alt="Sunlight breaking through the green canopy of a beech forest"></a><figcaption>Sunlit forest</figcaption></figure>
+      <figure style="--r:0.7500"><a href="image/spider-web-in-the-mist.jpg"><img src="image/spider-web-in-the-mist.jpg" width="1200" height="1600" loading="lazy" alt="A spider web covered in dew, with the sun behind mist"></a><figcaption>Spider web in the mist</figcaption></figure>
+      <figure style="--r:1.3333"><a href="image/curious-cow.jpg"><img src="image/curious-cow.jpg" width="1600" height="1200" loading="lazy" alt="A brown and white cow looking at the camera in a meadow full of dandelions"></a><figcaption>A curious cow</figcaption></figure>
+    </div>
+    <div class="row">
+      <figure style="--r:0.7500"><a href="image/boat-on-the-lake.jpg"><img src="image/boat-on-the-lake.jpg" width="1200" height="1600" loading="lazy" alt="A small white boat on a blue lake below a steep hillside with vineyards"></a><figcaption>Boat on the lake</figcaption></figure>
+      <figure style="--r:1.3333"><a href="image/among-the-cedars.jpg"><img src="image/among-the-cedars.jpg" width="1600" height="1200" loading="lazy" alt="Dark cedar branches framing a view over a bright forest"></a><figcaption>Among the cedars</figcaption></figure>
+      <figure style="--r:0.7500"><a href="image/kitten-on-a-chair.jpg"><img src="image/kitten-on-a-chair.jpg" width="1200" height="1600" loading="lazy" alt="A ginger and white kitten lying on a garden chair and looking at the camera"></a><figcaption>Kitten on a chair</figcaption></figure>
+    </div>
+    <div class="row">
+      <figure style="--r:0.7500"><a href="image/gulls-on-a-street-lamp.jpg"><img src="image/gulls-on-a-street-lamp.jpg" width="1200" height="1600" loading="lazy" alt="Four gulls sitting on a street lamp and one flying past, under a blue sky with clouds"></a><figcaption>Gulls on a street lamp</figcaption></figure>
+      <figure style="--r:1.3333"><a href="image/red-flowers-after-rain.jpg"><img src="image/red-flowers-after-rain.jpg" width="1600" height="1200" loading="lazy" alt="Red flowers in front of a green valley with houses, under heavy clouds"></a><figcaption>Red flowers after rain</figcaption></figure>
+      <figure style="--r:0.7500"><a href="image/cat-asleep-in-the-sun.jpg"><img src="image/cat-asleep-in-the-sun.jpg" width="1200" height="1600" loading="lazy" alt="A ginger and white cat sleeping on a wooden bench between flower pots"></a><figcaption>Cat asleep in the sun</figcaption></figure>
+    </div>
+    <div class="row">
+      <figure style="--r:1.3333"><a href="image/ammiq-wetland.jpg"><img src="image/ammiq-wetland.jpg" width="1600" height="1200" loading="lazy" alt="Two hikers on a grassy hillside above blue wetland pools and green fields"></a><figcaption>The wetland of Ammiq</figcaption></figure>
+      <figure style="--r:0.8000"><a href="image/chouwan-lake.jpg"><img src="image/chouwan-lake.jpg" width="1280" height="1600" loading="lazy" alt="Turquoise water winding between steep forested mountains"></a><figcaption>Chouwan Lake</figcaption></figure>
+      <figure style="--r:1.3333"><a href="image/tyre-sunset.jpg"><img src="image/tyre-sunset.jpg" width="1600" height="1200" loading="lazy" alt="Orange and purple sunset over the sea, seen through a glass door"></a><figcaption>Sunset in Tyre, South Lebanon</figcaption></figure>
+    </div>
+  </div>
+  <dialog id="viewer" aria-label="Photo viewer"><img id="v-img" alt=""><div class="bar"><span id="v-cap"></span><button type="button" id="v-prev">Previous</button><button type="button" id="v-next">Next</button><button type="button" id="v-close">Close</button></div></dialog>
+</section>
+</main>
+
+<footer class="band" id="contact"><h2>Contact</h2>
+<p><a class="mail" href="mailto:fatima.ezzeddine@supsi.ch">fatima.ezzeddine@supsi.ch</a></p>
+<p>Department of Innovative Technologies, SUPSI, Lugano, Switzerland</p>
+<p class="fine">This site sets no cookies and loads no trackers. The loan demo is a simplified illustration with made-up data, and runs entirely in your browser.</p></footer>
+<script src="js/publications.js"></script>
+<script src="js/main.js"></script>
 </body>
 </html>
